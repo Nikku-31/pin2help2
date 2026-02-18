@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533437448758",
+    "project_id": "pin2help2-d7b09",
+    "storage_bucket": "pin2help2-d7b09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533437448758:android:66cd8a93f1540f656d4e97",
+        "android_client_info": {
+          "package_name": "com.pinhelp.pin2help2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKz-V1XXbP5uU0ioMtdO4sMwdpTnFCLXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
